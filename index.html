@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Lab Exercise</title>
+
+    <!-- Step 2: Internal CSS -->
+    <style>
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        /* Step 4: Internal CSS */
+        p {
+            color: green;
+            font-family: Arial, sans-serif;
+        }
+        h2 {
+            color: darkred;
+            text-decoration: underline;
+        }
+        li {
+            color: navy;
+            font-size: 16px;
+        }
+
+        /* Step 6: Selectors (internal section) */
+        #special {
+            color: purple;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .highlight {
+            background-color: yellow;
+            border: 1px solid black;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        div p {
+            color: teal;
+        }
+        h1, h2, h3 {
+            font-family: Verdana, sans-serif;
+        }
+    </style>
+
+    <!-- Step 5 & Step 7: External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Font (Roboto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<h1>Welcome to CSS Lab</h1>
+
+<p>This is a simple paragraph styled with CSS.</p>
+
+<!-- Step 3: Inline CSS examples -->
+<p style="color: red; font-size: 18px;">This paragraph uses inline CSS.</p>
+
+<h2 style="background-color: yellow; padding: 10px;">
+    This heading has inline background color.
+</h2>
+
+<button style="background-color: green; color: white;">Styled Button</button>
+
+<p>Another paragraph for testing CSS styling.</p>
+
+<button>Click Me</button>
+
+<!-- Step 6: Selector examples -->
+<p id="special">This paragraph has an ID selector.</p>
+
+<p class="highlight">This paragraph uses a class selector.</p>
+
+<div>
+    <p>This paragraph is inside a div and uses the descendant selector.</p>
+</div>
+
+<!-- List for navigation bar demo -->
+<nav>
+    <ul class="nav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Step 7: Box -->
+<div class="box">Styled Box</div>
+
+</body>
+</html>
